@@ -1,0 +1,29 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="logoGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="320" height="320" rx="75" fill="#080612"/>
+  <rect x="12" y="12" width="296" height="296" rx="65"
+        fill="none" stroke="url(#logoGradient)" stroke-width="5"/>
+
+  <path d="M105 65h75c55 0 85 29 85 73 0 29-15 50-42 61
+           34 10 52 32 52 65 0 48-36 76-94 76H105V65z"
+        fill="url(#logoGradient)" filter="url(#glow)"
+        transform="translate(-20 -35) scale(.85)"/>
+
+  <circle cx="258" cy="62" r="9" fill="#38bdf8"/>
+  <circle cx="278" cy="85" r="5" fill="#c084fc"/>
+</svg>
